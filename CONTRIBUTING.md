@@ -64,7 +64,7 @@ You don't have to write code to contribute. Here's what we need:
 
 ```bash
 # Fork the repo on GitHub, then:
-git clone https://github.com/<your-username>/credchain.git
+git clone https://github.com/ChainGrids/StellarCredChain.git
 cd credchain
 ```
 

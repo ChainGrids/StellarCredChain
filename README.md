@@ -108,7 +108,7 @@ See [docs/SECURITY.md](docs/SECURITY.md) for the full security policy and vulner
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-org>/credchain.git
+git clone https://github.com/ChainGrids/StellarCredChain.git
 cd credchain
 ```
 
